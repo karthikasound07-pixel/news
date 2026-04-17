@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.db
+*.log
+verification/
+playwright-report/
+test-results/
+*.png
+EOF
