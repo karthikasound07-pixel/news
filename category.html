@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category | NewsFlash</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="top-bar">
+                <div class="logo">NewsFlash</div>
+                <nav class="main-nav" id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="category.html?cat=world">World</a>
+                    <a href="category.html?cat=politics">Politics</a>
+                    <a href="category.html?cat=technology">Technology</a>
+                    <a href="category.html?cat=sports">Sports</a>
+                    <a href="category.html?cat=entertainment">Entertainment</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="nav-actions">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search...">
+                        <i class="fas fa-search" style="position: absolute; right: 10px; color: var(--text-muted);"></i>
+                    </div>
+                    <button id="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 40px 20px;">
+        <h2 id="category-title" class="sidebar-title" style="font-size: 2.5rem; margin-bottom: 30px;">World News</h2>
+
+        <div class="article-grid">
+            <!-- Card 1 -->
+            <div class="card">
+                <a href="article.html">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="News" class="card-img">
+                    <div class="card-body">
+                        <span class="card-category">World</span>
+                        <h4 class="card-title">New Trade Agreement Set to Boost Global Economy</h4>
+                        <p class="card-text">Economic experts predict a 5% growth in international trade following the latest summit.</p>
+                        <span class="read-more">Read More <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+            <!-- Card 2 -->
+            <div class="card">
+                <a href="article.html">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="News" class="card-img">
+                    <div class="card-body">
+                        <span class="card-category">World</span>
+                        <h4 class="card-title">Sustainable Tourism Rising in Popularity Globally</h4>
+                        <p class="card-text">Travelers are increasingly choosing eco-friendly options for their summer vacations.</p>
+                        <span class="read-more">Read More <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+            <!-- Card 3 -->
+            <div class="card">
+                <a href="article.html">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="News" class="card-img">
+                    <div class="card-body">
+                        <span class="card-category">World</span>
+                        <h4 class="card-title">Space Agency Announces Mission to Explore Mars Moon</h4>
+                        <p class="card-text">A new robotic mission is scheduled to launch early next year to study Phobos.</p>
+                        <span class="read-more">Read More <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+            <!-- Card 4 -->
+            <div class="card">
+                <a href="article.html">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="News" class="card-img">
+                    <div class="card-body">
+                        <span class="card-category">World</span>
+                        <h4 class="card-title">Historic Library Digitizes Rare Manuscript Collection</h4>
+                        <p class="card-text">Scholars worldwide can now access centuries-old documents through a new online portal.</p>
+                        <span class="read-more">Read More <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+            <!-- More cards could be here -->
+        </div>
+
+        <div class="text-center" style="margin-top: 50px;">
+            <button class="btn" id="load-more">Load More Articles</button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">NewsFlash</div>
+                    <p>Providing reliable, up-to-the-minute news coverage from across the globe.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="category.html">Categories</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 NewsFlash. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

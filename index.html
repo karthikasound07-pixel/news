@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsFlash | Your Daily Dose of News</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="top-bar">
+                <div class="logo">NewsFlash</div>
+                <nav class="main-nav" id="main-nav">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="category.html?cat=world">World</a>
+                    <a href="category.html?cat=politics">Politics</a>
+                    <a href="category.html?cat=technology">Technology</a>
+                    <a href="category.html?cat=sports">Sports</a>
+                    <a href="category.html?cat=entertainment">Entertainment</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="nav-actions">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search...">
+                        <i class="fas fa-search" style="position: absolute; right: 10px; color: var(--text-muted);"></i>
+                    </div>
+                    <button id="theme-toggle" title="Toggle Dark Mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="ticker-wrap">
+        <div class="container">
+            <div class="ticker">
+                <div class="ticker-item"><span>BREAKING:</span> New technology breakthrough in renewable energy...</div>
+                <div class="ticker-item"><span>BREAKING:</span> Global summit discusses climate change initiatives...</div>
+                <div class="ticker-item"><span>BREAKING:</span> Major sports event announced for next year...</div>
+                <div class="ticker-item"><span>BREAKING:</span> Entertainment industry celebrates new award winners...</div>
+            </div>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="main-grid">
+            <div class="main-content">
+                <!-- Featured Headline -->
+                <section class="featured-article">
+                    <a href="article.html">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1585829365234-781fcddec458?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Featured News">
+                        <div class="featured-content">
+                            <span class="card-category" style="color: #fff;">Technology</span>
+                            <h2>The Future of Artificial Intelligence: Transforming Industries in 2024</h2>
+                            <p>Discover how AI is reshaping the global economy and what it means for the future of work and innovation.</p>
+                        </div>
+                    </a>
+                </section>
+
+                <!-- Latest News Grid -->
+                <section>
+                    <h3 class="sidebar-title">Latest News</h3>
+                    <div class="article-grid">
+                        <!-- News Card 1 -->
+                        <div class="card">
+                            <a href="article.html">
+                                <img loading="lazy" src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="News Image" class="card-img">
+                                <div class="card-body">
+                                    <span class="card-category">World</span>
+                                    <h4 class="card-title">Global Summit Reaches Landmark Climate Agreement</h4>
+                                    <p class="card-text">World leaders have pledged to reduce carbon emissions by 50% by 2030 in a historic pact.</p>
+                                    <span class="read-more">Read More <i class="fas fa-arrow-right"></i></span>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- News Card 2 -->
+                        <div class="card">
+                            <a href="article.html">
+                                <img loading="lazy" src="https://images.unsplash.com/photo-1461896756964-342550599a74?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="News Image" class="card-img">
+                                <div class="card-body">
+                                    <span class="card-category">Sports</span>
+                                    <h4 class="card-title">Underdog Team Wins Championship in Stunning Upset</h4>
+                                    <p class="card-text">Against all odds, the local favorites clinched the title in the final minutes of the game.</p>
+                                    <span class="read-more">Read More <i class="fas fa-arrow-right"></i></span>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- News Card 3 -->
+                        <div class="card">
+                            <a href="article.html">
+                                <img loading="lazy" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="News Image" class="card-img">
+                                <div class="card-body">
+                                    <span class="card-category">Technology</span>
+                                    <h4 class="card-title">New Smartphone Features Revolutionize Mobile Photography</h4>
+                                    <p class="card-text">The latest flagship device boasts a camera system that rivals professional DSLRs.</p>
+                                    <span class="read-more">Read More <i class="fas fa-arrow-right"></i></span>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- News Card 4 -->
+                        <div class="card">
+                            <a href="article.html">
+                                <img loading="lazy" src="https://images.unsplash.com/photo-1491336477066-31156b5e4f35?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="News Image" class="card-img">
+                                <div class="card-body">
+                                    <span class="card-category">Politics</span>
+                                    <h4 class="card-title">New Economic Policy Aims to Tackle Inflation</h4>
+                                    <p class="card-text">The government has unveiled a comprehensive plan to stabilize the national economy.</p>
+                                    <span class="read-more">Read More <i class="fas fa-arrow-right"></i></span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Trending Now</h3>
+                    <div class="trending-item">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=60" alt="Trending">
+                        <div class="trending-content">
+                            <h4><a href="article.html">Top 10 Travel Destinations for 2024</a></h4>
+                        </div>
+                    </div>
+                    <div class="trending-item">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=60" alt="Trending">
+                        <div class="trending-content">
+                            <h4><a href="article.html">The Evolution of Modern Music Streaming</a></h4>
+                        </div>
+                    </div>
+                    <div class="trending-item">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=60" alt="Trending">
+                        <div class="trending-content">
+                            <h4><a href="article.html">Gaming Industry Trends to Watch This Year</a></h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Categories</h3>
+                    <ul class="categories-list">
+                        <li><a href="category.html?cat=world">World <span>(24)</span></a></li>
+                        <li><a href="category.html?cat=politics">Politics <span>(18)</span></a></li>
+                        <li><a href="category.html?cat=technology">Technology <span>(32)</span></a></li>
+                        <li><a href="category.html?cat=sports">Sports <span>(15)</span></a></li>
+                        <li><a href="category.html?cat=entertainment">Entertainment <span>(21)</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Newsletter</h3>
+                    <p>Stay updated with our latest news and offers delivered to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit" class="btn">Join</button>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">NewsFlash</div>
+                    <p>Providing reliable, up-to-the-minute news coverage from across the globe. Your trusted source for information.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="category.html">Categories</a></li>
+                        <li><a href="article.html">Latest News</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-categories">
+                    <h3>Top Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="category.html?cat=world">World News</a></li>
+                        <li><a href="category.html?cat=technology">Tech & Innovation</a></li>
+                        <li><a href="category.html?cat=politics">Political Analysis</a></li>
+                        <li><a href="category.html?cat=sports">Sports Highlights</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 News St, Media City</li>
+                        <li><i class="fas fa-phone"></i> +1 (234) 567-890</li>
+                        <li><i class="fas fa-envelope"></i> info@newsflash.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 NewsFlash. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

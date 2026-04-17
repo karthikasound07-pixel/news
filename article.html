@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article Title | NewsFlash</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="top-bar">
+                <div class="logo">NewsFlash</div>
+                <nav class="main-nav" id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="category.html?cat=world">World</a>
+                    <a href="category.html?cat=politics">Politics</a>
+                    <a href="category.html?cat=technology">Technology</a>
+                    <a href="category.html?cat=sports">Sports</a>
+                    <a href="category.html?cat=entertainment">Entertainment</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="nav-actions">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search...">
+                        <i class="fas fa-search" style="position: absolute; right: 10px; color: var(--text-muted);"></i>
+                    </div>
+                    <button id="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-grid">
+            <div class="main-content">
+                <article>
+                    <header class="article-header">
+                        <span class="card-category">Technology</span>
+                        <h1 style="font-size: 3rem; margin-top: 10px;">The Future of Artificial Intelligence: Transforming Industries in 2024</h1>
+                        <div class="article-meta">
+                            <span>By <strong>John Doe</strong></span> |
+                            <span>Published on May 15, 2024</span>
+                        </div>
+                    </header>
+
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1585829365234-781fcddec458?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Featured Image" class="article-featured-img">
+
+                    <div class="article-content">
+                        <p>Artificial Intelligence (AI) has moved beyond being a mere buzzword to becoming a fundamental driver of innovation across various sectors. As we move further into 2024, the impact of AI is becoming increasingly visible, from automated manufacturing processes to personalized healthcare solutions.</p>
+
+                        <h3>The Rise of Generative AI</h3>
+                        <p>One of the most significant developments in recent years has been the explosion of generative AI. Tools that can create text, images, and even code are revolutionizing how creative professionals work. This technology isn't just about efficiency; it's about expanding the boundaries of what's possible.</p>
+
+                        <p>Industry experts suggest that companies adopting AI-driven workflows are seeing up to a 40% increase in productivity. However, this shift also brings about important questions regarding job displacement and the ethical use of AI-generated content.</p>
+
+                        <h3>AI in Healthcare</h3>
+                        <p>Perhaps the most promising application of AI is in the field of medicine. Advanced algorithms are now capable of analyzing medical images with greater precision than ever before, leading to earlier detection of diseases like cancer.</p>
+
+                        <p>Moreover, AI is playing a crucial role in drug discovery, significantly shortening the time it takes to bring life-saving medications to market. By simulating how different compounds interact at a molecular level, AI can identify potential candidates for new drugs in a fraction of the time traditional methods require.</p>
+                    </div>
+
+                    <div class="share-buttons">
+                        <span>Share:</span>
+                        <a href="#" class="btn" style="background-color: #3b5998;"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="btn" style="background-color: #1da1f2;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="btn" style="background-color: #0077b5;"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="btn" style="background-color: #25d366;"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </article>
+
+                <section class="related-articles" style="margin-top: 50px;">
+                    <h3 class="sidebar-title">Related Articles</h3>
+                    <div class="article-grid">
+                        <div class="card">
+                            <a href="#">
+                                <img loading="lazy" src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="Related" class="card-img">
+                                <div class="card-body">
+                                    <h4 class="card-title">Ethics in the Age of Robotics</h4>
+                                    <span class="read-more">Read More</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="card">
+                            <a href="#">
+                                <img loading="lazy" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=60" alt="Related" class="card-img">
+                                <div class="card-body">
+                                    <h4 class="card-title">Cybersecurity Trends for 2024</h4>
+                                    <span class="read-more">Read More</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sidebar">
+                <!-- Sidebar content (reused from index) -->
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Trending Now</h3>
+                    <!-- Trending items -->
+                    <div class="trending-item">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=60" alt="Trending">
+                        <div class="trending-content">
+                            <h4><a href="#">Top 10 Travel Destinations for 2024</a></h4>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <!-- Footer content (reused) -->
+        <div class="container text-center" style="padding: 20px 0;">
+            <p>&copy; 2024 NewsFlash. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

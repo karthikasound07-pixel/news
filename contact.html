@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | NewsFlash</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="top-bar">
+                <div class="logo">NewsFlash</div>
+                <nav class="main-nav" id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="category.html?cat=world">World</a>
+                    <a href="category.html?cat=politics">Politics</a>
+                    <a href="category.html?cat=technology">Technology</a>
+                    <a href="category.html?cat=sports">Sports</a>
+                    <a href="category.html?cat=entertainment">Entertainment</a>
+                    <a href="contact.html" class="active">Contact</a>
+                </nav>
+                <div class="nav-actions">
+                    <button id="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 40px 20px;">
+        <h2 class="sidebar-title" style="font-size: 2.5rem; margin-bottom: 30px;">Contact Us</h2>
+
+        <div class="main-grid">
+            <div class="main-content">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name">
+                        <span class="error-message" id="name-error">Please enter your name.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email">
+                        <span class="error-message" id="email-error">Please enter a valid email address.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message"></textarea>
+                        <span class="error-message" id="message-error">Please enter your message.</span>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                    <div id="form-success" style="display: none; color: green; margin-top: 15px; font-weight: bold;">
+                        Thank you! Your message has been sent.
+                    </div>
+                </form>
+            </div>
+
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Contact Details</h3>
+                    <ul class="footer-links" style="color: var(--text-color);">
+                        <li style="margin-bottom: 15px;"><i class="fas fa-map-marker-alt" style="color: var(--primary-color); margin-right: 10px;"></i> 123 News Street, Media City, NY 10001</li>
+                        <li style="margin-bottom: 15px;"><i class="fas fa-phone" style="color: var(--primary-color); margin-right: 10px;"></i> +1 (234) 567-890</li>
+                        <li style="margin-bottom: 15px;"><i class="fas fa-envelope" style="color: var(--primary-color); margin-right: 10px;"></i> support@newsflash.com</li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Our Location</h3>
+                    <!-- Placeholder for Map -->
+                    <div style="width: 100%; height: 200px; background-color: #eee; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #888;">
+                        <i class="fas fa-map-marked-alt" style="font-size: 3rem;"></i>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2024 NewsFlash. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
